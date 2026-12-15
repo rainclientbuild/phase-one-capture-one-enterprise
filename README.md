@@ -71,3 +71,4 @@ Rarely. Token syntax and output naming have stayed stable since 2025.4, and impo
 Capture One is a trademark of Phase One A/S. Windows is a trademark of Microsoft Corporation. Version numbers and release dates listed here reflect published builds of Phase One Capture One Enterprise for Windows 10 and Windows 11.
 
 <!-- m:bab7500924 -->
+
